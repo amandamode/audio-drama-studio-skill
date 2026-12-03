@@ -4,7 +4,7 @@ license: MIT
 description: Turn a story or audio drama (such as SeedAudio 1.5) into a 1080p illustrated motion-comic video using static stills + deterministic HyperFrames code instead of video models. Supports zero-cost image workflows (Google Flow / Nano Banana 2.1 downloads or screenshots with automatic rounded-border trimming and white-background puppet cutouts), 24kHz-safe 50ms RMS audio peak alignment, one-flag clean cinematic subtitles vs prompt-showcase overlays, and automatic social-ready faststart MP4 compression (<80MB). Use when asked to turn a novel/story into an audio drama video, animate a radio play, "广播剧配画面", "剪纸立体书视频", "静图+代码做动态漫", or "低成本音频转视频".
 metadata:
   author: amandamode
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Audio Drama Studio
