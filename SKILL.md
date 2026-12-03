@@ -4,7 +4,7 @@ license: MIT
 description: Turn a story or audio drama (such as SeedAudio 1.5) into a 1080p illustrated motion-comic video using static stills + deterministic HyperFrames code instead of video models. Supports zero-cost image workflows (Google Flow / Nano Banana 2.1 downloads or screenshots with automatic rounded-border trimming and white-background puppet cutouts), 24kHz-safe 50ms RMS audio peak alignment, one-flag clean cinematic subtitles vs prompt-showcase overlays, and automatic social-ready faststart MP4 compression (<80MB). Use when asked to turn a novel/story into an audio drama video, animate a radio play, "广播剧配画面", "剪纸立体书视频", "静图+代码做动态漫", or "低成本音频转视频".
 metadata:
   author: amandamode
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Audio Drama Studio
@@ -37,8 +37,10 @@ Turn a multi-voice audio drama into a 1080p30 illustrated motion-comic video at 
    - Drop raw downloads **or Retina screenshots** into `assets/raw/`. Run:
      `python3 <skill>/scripts/prep_assets.py tools/prep.json`
      to auto-trim rounded screenshot corners, flood-fill remove `#FFFFFF` backgrounds, add cardstock rims + soft shadows (`puppet`), fit plates to `1920x1080`, and write `assets/img/manifest.json`.
-5. **Code scenes & visually inspect**:
-   - Copy `assets/index.tpl.html` to project `index.html`, mount scene compositions (`compositions/s1-*.html` ...), and build deterministic motion following `references/motion-recipes.md`.
+5. **Compile scenes from `storyboard.json` & visually inspect**:
+   - Write a declarative `storyboard.json` (title, scenes, dual-angle `bg` plates, `puppet`/`puppetTalk`, `particles`, `impactAt`/`impactImg`, `coldAt`) and compile the entire HyperFrames project in one command (also checks disk space ≥ 3 GB):
+     `python3 <skill>/scripts/build_project.py storyboard.json`
+   - Customize individual scene HTML only if bespoke choreography is needed (see `references/motion-recipes.md`).
    - Run `npx --yes hyperframes check --json` and `npx --yes hyperframes snapshot --at <key-beats> --out tools/work/snaps`, then inspect `contact-sheet.jpg` for overlaps, tofu fonts, or cutout edges before rendering.
 6. **Render & social-ready export**:
    - Check free disk space (`df -h`, require ≥ 3 GB free).

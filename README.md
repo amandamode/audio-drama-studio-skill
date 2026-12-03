@@ -10,6 +10,7 @@ All camera motion, pop-up parallax, paper-puppet acting, SFX impact shakes, part
 - **Zero-cost art pipeline**: Works seamlessly with **Google Flow (Nano Banana 2.1)** downloads *or* macOS Retina screenshots—`prep_assets.py` automatically trims rounded screenshot borders, flood-fills pure white backgrounds into transparent cutouts, and adds cardstock rims & soft 3D drop shadows.
 - **24kHz-safe RMS audio alignment**: Automatically resamples to 44.1kHz before computing true 50ms RMS envelopes (`audio_envelope.py`) so silent SFX peaks (snaps, bells, heartbeats) land on the exact frame.
 - **Clean Cinema vs Prompt Showcase mode**: One `--mode clean` / `--mode showcase` flag switches between clean centered movie subtitles (ready for X / YouTube / Douyin / Xiaohongshu) and full prompt-review overlays.
+- **Data-driven one-click project compiler (`build_project.py`, v1.1)**: Describe scenes in a concise `storyboard.json` (dual-angle Ken Burns plates, talking puppets, snow/petals/motes particles, SFX impact shakes, cold desaturation, smooth transitions) and compile a ready-to-render HyperFrames project in one command—no hand-writing 400 lines of HTML/GSAP.
 - **Auto social-ready compression**: Transcodes raw ~200MB renders into crisp ~60–70MB `faststart` 1080p MP4s with lossless audio copy (`export_social.py`), avoiding 200MB preview/upload limits.
 
 ## Quick Install

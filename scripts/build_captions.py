@@ -61,7 +61,7 @@ def build_html(data: dict, style_key: str, mode: str) -> str:
     return f"""<template>
   <style>
     @font-face {{ font-family: "ADSerif"; src: local("{pal['serif']} Bold"), local("{pal['serif']}"); font-weight: 700; }}
-    @font-face {{ font-family: "ADSans"; src: local("PingFang SC"), local("{pal['sans']}"), local("Heiti SC"); }}
+    @font-face {{ font-family: "ADSans"; src: local("Hiragino Sans GB"), local("HiraginoSansGB-W3"), local("STHeiti"); }}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
     .capgroup {{ position: absolute; left: 0; right: 0; bottom: {bottom_px}px; text-align: center; }}
     .capin {{ display: flex; flex-direction: column; align-items: center; gap: 10px; }}
