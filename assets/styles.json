@@ -1,0 +1,35 @@
+{
+  "default": "papercut",
+  "presets": {
+    "papercut": {
+      "name": "多层彩色剪纸立体书",
+      "lock_en": "Multi-layered colored cardstock papercut pop-up book illustration, every shape is hand-cut colored paper with fibrous torn edges and soft layered drop shadows, flat saturated colors, subtle hand-drawn ink lines",
+      "cutout": {"rim": 3, "rimColor": [250, 246, 238], "shadow": [8, 10], "shadowAlpha": 0.32},
+      "captions": {"serif": "Songti SC", "sans": "Hiragino Sans GB", "plate": "rgba(16,18,28,.64)", "card": "#fff4dc", "ink": "#fffaf0", "accents": ["#fffaf0", "#fde74c", "#ff8a5b", "#5bc0eb", "#9bc53d"]}
+    },
+    "ink-shadow": {
+      "name": "宣纸水墨皮影",
+      "lock_en": "Traditional Chinese shadow-puppet and ink-wash illustration on textured xuan paper, translucent carved leather cut-out silhouettes, vermilion and indigo accents, warm backlit glow",
+      "cutout": {"rim": 0, "rimColor": [0, 0, 0], "shadow": [6, 8], "shadowAlpha": 0.25},
+      "captions": {"serif": "Songti SC", "sans": "Hiragino Sans GB", "plate": "rgba(28,18,12,.64)", "card": "#efe3c8", "ink": "#f5ede0", "accents": ["#f5ede0", "#d9534f", "#5b8fb9", "#c99a4b", "#7fb069"]}
+    },
+    "copperplate": {
+      "name": "铜版画纸偶剧场",
+      "lock_en": "19th-century Victorian copperplate etching illustration, dense cross-hatching and ink linework on aged textured paper, limited palette of coal black, iron grey, muted amber and dark crimson",
+      "cutout": {"rim": 5, "rimColor": [236, 228, 208], "shadow": [10, 12], "shadowAlpha": 0.38},
+      "captions": {"serif": "Songti SC", "sans": "Hiragino Sans GB", "plate": "rgba(13,11,9,.68)", "card": "#e6dcc3", "ink": "#efe7d2", "accents": ["#efe7d2", "#e3c063", "#bdb7ff", "#e08f7a", "#9fd3c7"]}
+    },
+    "storybook-cel": {
+      "name": "温暖绘本插画",
+      "lock_en": "Warm luminous picture-book illustration, soft painterly brushwork, clean outlines, glowing warm lanterns, rich cozy props and soft depth-of-field bokeh",
+      "cutout": {"rim": 5, "rimColor": [255, 255, 255], "shadow": [0, 10], "shadowAlpha": 0.22},
+      "captions": {"serif": "Songti SC", "sans": "Hiragino Sans GB", "plate": "rgba(34,26,52,.60)", "card": "#fff7ea", "ink": "#ffffff", "accents": ["#ffffff", "#ffd36e", "#ffb4c8", "#8fd3ff", "#b9a7ff"]}
+    },
+    "noir-manga": {
+      "name": "黑白网点漫画",
+      "lock_en": "High-contrast black-and-white graphic novel manga illustration, bold ink shadows, screentone halftones, dramatic perspective and speed lines, strictly monochrome",
+      "cutout": {"rim": 4, "rimColor": [255, 255, 255], "shadow": [0, 0], "shadowAlpha": 0.0},
+      "captions": {"serif": "Songti SC", "sans": "Hiragino Sans GB", "plate": "rgba(0,0,0,.74)", "card": "#f4f4f4", "ink": "#ffffff", "accents": ["#ffffff", "#ffd400", "#ff5a5a", "#7fdcff", "#b6ff8a"]}
+    }
+  }
+}
