@@ -10,7 +10,8 @@ All camera motion, pop-up parallax, paper-puppet acting, SFX impact shakes, part
 - **Zero-cost art pipeline**: Works seamlessly with **Google Flow (Nano Banana 2.1)** downloads *or* macOS Retina screenshots—`prep_assets.py` automatically trims rounded screenshot borders, flood-fills pure white backgrounds into transparent cutouts, and adds cardstock rims & soft 3D drop shadows.
 - **24kHz-safe RMS audio alignment**: Automatically resamples to 44.1kHz before computing true 50ms RMS envelopes (`audio_envelope.py`) so silent SFX peaks (snaps, bells, heartbeats) land on the exact frame.
 - **Clean Cinema vs Prompt Showcase mode**: One `--mode clean` / `--mode showcase` flag switches between clean centered movie subtitles (ready for X / YouTube / Douyin / Xiaohongshu) and full prompt-review overlays.
-- **Data-driven one-click project compiler (`build_project.py`, v1.1)**: Describe scenes in a concise `storyboard.json` (dual-angle Ken Burns plates, talking puppets, snow/petals/motes particles, SFX impact shakes, cold desaturation, smooth transitions) and compile a ready-to-render HyperFrames project in one command—no hand-writing 400 lines of HTML/GSAP.
+- **Data-driven one-click project compiler (`build_project.py`, v1.2)**: Describe scenes in a concise `storyboard.json` with grounded/mirrored puppet placement (`puppetPos`, `puppetEnter`, `puppetMotion`), declarative weather & action FX (`rain`, `lightningAt`, `sparksAt`, `leaves`, `slashAt`, `ripplesAt`, parallax `petals`, `embers`), multi-beat `impacts`, high-contrast title cards, and cold desaturation—compile a full HyperFrames project in one command.
+- **Exact ±0.2s audio-to-subtitle alignment (v1.2)**: Enforces Whisper forced alignment or 60s-chunk direct listening (never RMS-only guessing under ambient rain/music) + single-line Chinese caption discipline.
 - **Auto social-ready compression**: Transcodes raw ~200MB renders into crisp ~60–70MB `faststart` 1080p MP4s with lossless audio copy (`export_social.py`), avoiding 200MB preview/upload limits.
 
 ## Quick Install
@@ -48,7 +49,8 @@ audio-drama-studio-skill/
 │   ├── audio_envelope.py          # 44.1kHz-resampled 50ms RMS envelope & ASCII peaks
 │   ├── prep_assets.py             # Screenshot border trim, unwhite cutout, paper puppet & 1080p fit
 │   ├── build_captions.py          # Clean cinema or prompt-showcase caption generator
-│   └── export_social.py           # Faststart <80MB 1080p compression & loudness check
+│   ├── build_project.py           # Declarative storyboard.json -> HyperFrames compiler (v1.2)
+│   └── export_social.py           # Faststart <150MB 1080p compression & loudness check
 └── assets/
     ├── styles.json                # Style lock sentences, cutout specs & subtitle palettes
     └── index.tpl.html             # HyperFrames root template with window.AD helpers

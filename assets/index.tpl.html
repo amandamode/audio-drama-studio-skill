@@ -36,6 +36,12 @@
       // Deterministic timeline helpers shared across all scenes
       window.AD = {
         clamp(v, a, b) { return v < a ? a : v > b ? b : v; },
+        ss(a, b, x) {
+          const t = x <= a ? 0 : x >= b ? 1 : (x - a) / (b - a);
+          return t * t * (3 - 2 * t);
+        },
+        eio(u) { return u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; },
+        eo(u) { return 1 - Math.pow(1 - u, 3); },
         kf(t, keys) {
           if (t <= keys[0][0]) return keys[0][1];
           for (let i = 1; i < keys.length; i++) {
